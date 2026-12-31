@@ -1,0 +1,16 @@
+Câu giao việc gợi ý. Sửa lại theo ý bạn, mỗi việc một hội thoại.
+
+1. Hiểu app
+Đọc toàn bộ dự án này, chưa sửa gì. Giải thích cho người mới: app làm gì, chạy thế nào, dữ liệu nằm ở đâu, một phiếu giặt đi qua những trạng thái nào. Vẽ sơ đồ bằng Mermaid. Chỗ nào README nói khác code thì liệt kê, kèm tệp và dòng. Chỗ nào bạn chưa chắc thì nói là chưa chắc.
+
+2. Tái hiện lỗi
+Đọc docs/bug-ticket.md. Viết test tái hiện lỗi, chạy test và cho tôi thấy nó trượt. Nêu nguyên nhân kèm bằng chứng. Chưa sửa code.
+
+3. Sửa lỗi
+Sửa đúng nguyên nhân đó, thay đổi ít nhất có thể, không sửa file test. Chạy test rồi báo kết quả. Chưa commit.
+
+4. Yêu cầu đổi
+Đọc docs/change-request.md. Lập kế hoạch ngắn, nêu rõ cách giữ dữ liệu đang có trong shop.db. Chờ tôi duyệt rồi mới làm.
+
+5. Review (hội thoại mới)
+Review các thay đổi so với commit "giao dien, sua gia, bo csv". Chỉ báo cáo lỗi và rủi ro, chưa sửa.
